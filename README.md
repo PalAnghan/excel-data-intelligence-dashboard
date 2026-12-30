@@ -2,6 +2,9 @@
 
 An Excel project that analyzes 250 customer transactions (April 2024 to April 2025) to find what sells, where it sells and who buys the most.
 
+Video : 
+https://drive.google.com/file/d/1aJfJcYee8XmG0zSOvKc0hGXzFHSBbyee/view?usp=sharing
+
 ## Key results
 
 | Metric | Result |
